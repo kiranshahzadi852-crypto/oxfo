@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OxfoKids - Learn & Play!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-text">🌟 OxfoKids</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#" class="nav-link active" data-target="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-target="kg">KG</a></li>
+                <li><a href="#" class="nav-link" data-target="grade1-5">Grade 1-5</a></li>
+                <li><a href="#" class="nav-link" data-target="worksheets">Worksheets</a></li>
+                <li><a href="#" class="nav-link" data-target="stories">Stories</a></li>
+                <li><a href="#" class="nav-link" data-target="parents">Parents Guide</a></li>
+            </ul>
+        </nav>
+        <div class="search-container">
+            <input type="text" placeholder="Search lessons..." class="search-input">
+            <button class="search-btn">🔍</button>
+        </div>
+        <button class="mobile-menu-btn">☰</button>
+    </header>
+
+    <!-- Main Content Area where views will be toggled -->
+    <main id="main-content">
+        <!-- Home Page Section -->
+        <section id="home" class="page-section active-section">
+            <div class="hero">
+                <h1>Welcome to OxfoKids! 🎈</h1>
+                <p>Fun and learning based on the Oxford English curriculum!</p>
+                <button class="cta-btn popup-anim">Start Learning</button>
+            </div>
+            <div class="class-grid">
+                <div class="class-card" onclick="document.querySelector('[data-target=\'kg\']').click()">
+                    <h2>Kindergarten 🧸</h2>
+                    <p>Start your learning journey here!</p>
+                </div>
+                <div class="class-card" onclick="document.querySelector('[data-target=\'grade1-5\']').click()">
+                    <h2>Grades 1-5 📚</h2>
+                    <p>Advance your English skills!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KG Section -->
+        <section id="kg" class="page-section hidden">
+            <h1 class="page-title">Kindergarten 🧸</h1>
+
+            <div class="content-modules">
+                <!-- Phonics Groups -->
+                <article class="module-card phonics">
+                    <h2>🔤 Phonics Groups</h2>
+                    <div class="phonics-grid">
+                        <div class="phonic-item">Single Sounds (A-Z)</div>
+                        <div class="phonic-item">Blends (bl, br, cl)</div>
+                        <div class="phonic-item">Digraphs (sh, ch, th)</div>
+                        <div class="phonic-item">Short Vowels</div>
+                        <div class="phonic-item">Long Vowels</div>
+                        <div class="phonic-item">Word Families (-at, -in)</div>
+                    </div>
+                </article>
+
+                <!-- Video Lessons -->
+                <article class="module-card videos">
+                    <h2>📺 Video Lessons</h2>
+                    <div class="video-placeholder">
+                        <span class="play-icon">▶️</span>
+                        <p>Lesson 1: The Alphabet Song</p>
+                    </div>
+                </article>
+
+                <!-- Stories with audio -->
+                <article class="module-card stories">
+                    <h2>📖 Stories with Audio</h2>
+                    <div class="story-item">
+                        <img src="https://via.placeholder.com/80x80" alt="Story Cover">
+                        <div class="story-info">
+                            <h3>The Cat in the Hat</h3>
+                            <button class="audio-btn">🔊 Listen</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Worksheets -->
+                <article class="module-card worksheets">
+                    <h2>📝 Printable Worksheets</h2>
+                    <ul class="worksheet-list">
+                        <li><a href="#" class="download-link">📄 Alphabet Trace (PDF)</a></li>
+                        <li><a href="#" class="download-link">📄 Find the Missing Letter (PDF)</a></li>
+                    </ul>
+                </article>
+
+                <!-- Vocabulary -->
+                <article class="module-card vocabulary">
+                    <h2>🗣️ Vocabulary List</h2>
+                    <div class="vocab-words">
+                        <span>Apple</span><span>Bear</span><span>Cat</span><span>Dog</span>
+                    </div>
+                </article>
+
+                <!-- Quizzes -->
+                <article class="module-card quizzes">
+                    <h2>🎮 Mini Quizzes</h2>
+                    <div class="quiz-container" id="kg-quiz">
+                        <p class="question">What sound does 'A' make?</p>
+                        <div class="options">
+                            <button class="quiz-btn">/ah/</button>
+                            <button class="quiz-btn alert-wrong">/b/</button>
+                            <button class="quiz-btn alert-wrong">/ch/</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Grade 1-5 Section -->
+        <section id="grade1-5" class="page-section hidden">
+            <h1 class="page-title">Grades 1 to 5 📚</h1>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem;">Select a grade to see topics</p>
+            <div class="grade-filters">
+                <button class="filter-btn active">Grade 1</button>
+                <button class="filter-btn">Grade 2</button>
+                <button class="filter-btn">Grade 3</button>
+                <button class="filter-btn">Grade 4</button>
+                <button class="filter-btn">Grade 5</button>
+            </div>
+
+            <div class="content-modules" style="margin-top: 2rem;">
+                <!-- Similar structure as KG for Grade 1 content -->
+                <article class="module-card phonics">
+                    <h2>🔤 Advanced Phonics & Grammar</h2>
+                    <div class="phonics-grid">
+                        <div class="phonic-item">Nouns & Verbs</div>
+                        <div class="phonic-item">Adjectives</div>
+                        <div class="phonic-item">Sight Words</div>
+                    </div>
+                </article>
+                <article class="module-card videos">
+                    <h2>📺 Grammar Lessons</h2>
+                    <div class="video-placeholder">
+                        <span class="play-icon">▶️</span>
+                        <p>Lesson: Action Verbs</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Additional placeholder sections for routing -->
+        <section id="worksheets" class="page-section hidden">
+            <h1>Worksheets ✏️</h1>
+        </section>
+        <section id="stories" class="page-section hidden">
+            <h1>Stories 📖</h1>
+        </section>
+        <section id="parents" class="page-section hidden">
+            <h1>Parents Guide 🧑‍🏫</h1>
+        </section>
+    </main>
+
+    <!-- Comprehensive Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2>OxfoKids</h2>
+                <p>Making learning English fun and engaging for kids from Kindergarten to Grade 5.</p>
+            </div>
+            <div class="footer-section links">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Classes</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 OxfoKids | Designed with ❤️ for kids everywhere
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
